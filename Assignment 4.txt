@@ -1,0 +1,7 @@
+Write a program to use switch case statement to display following based on user input
+
+1--- Read
+2----Write
+3---Delete
+4---Fetch
+

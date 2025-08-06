@@ -1,0 +1,7 @@
+Write a program to get  4 digit PIN value from user and compare it  against the value
+1243. Use if else to compare and print either of the following text
+
+if the entered value is equal to 1243 then print "Transaction successful"
+
+else PIN number is wrong
+
